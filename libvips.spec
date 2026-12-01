@@ -20,8 +20,10 @@ BuildOption:	-Dvapi=false
 BuildOption:	-Dfuzz=false
 BuildOption:	-Ddeprecated=false
 BuildOption:	-Dintrospection=disabled
+# ImageMagick, PDFium and OpenSlide are not in the cooker repositories.
 # ImageMagick and PDFium duplicate loaders we already get from libjpeg,
-# libpng, libheif, libjxl and poppler. These libraries are not packaged.
+# libpng, libheif, libjxl and poppler. OpenSlide is only for whole-slide
+# microscopy images.
 BuildOption:	-Dmagick=disabled
 BuildOption:	-Dpdfium=disabled
 BuildOption:	-Dnifti=disabled
@@ -51,7 +53,7 @@ BuildOption:	-Dmatio=enabled
 BuildOption:	-Dimagequant=enabled
 BuildOption:	-Dzlib=enabled
 BuildOption:	-Dcgif=enabled
-BuildOption:	-Dopenslide=enabled
+BuildOption:	-Dopenslide=disabled
 
 BuildRequires:	pkgconfig(glib-2.0) >= 2.52
 BuildRequires:	pkgconfig(gobject-2.0)
@@ -84,7 +86,6 @@ BuildRequires:	pkgconfig(libarchive)
 BuildRequires:	pkgconfig(zlib)
 BuildRequires:	pkgconfig(cgif)
 BuildRequires:	pkgconfig(imagequant)
-BuildRequires:	pkgconfig(openslide)
 
 %description
 libvips is a demand-driven, threaded image processing library.
