@@ -82,6 +82,8 @@ BuildRequires:	pkgconfig(libhwy)
 BuildRequires:	pkgconfig(libraw)
 BuildRequires:	pkgconfig(cfitsio)
 BuildRequires:	pkgconfig(matio)
+# matio.pc links with -lhdf5 and does not require the hdf5 development files.
+BuildRequires:	hdf5-devel
 BuildRequires:	pkgconfig(libarchive)
 BuildRequires:	pkgconfig(zlib)
 BuildRequires:	pkgconfig(cgif)
