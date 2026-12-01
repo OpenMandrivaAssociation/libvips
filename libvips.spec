@@ -55,6 +55,7 @@ BuildOption:	-Dzlib=enabled
 BuildOption:	-Dcgif=enabled
 BuildOption:	-Dopenslide=disabled
 
+BuildRequires:	gettext
 BuildRequires:	pkgconfig(glib-2.0) >= 2.52
 BuildRequires:	pkgconfig(gobject-2.0)
 BuildRequires:	pkgconfig(gio-2.0)
